@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ... he/him
 - ⚡ Fun fact: ... idk
 -->
-Where you go to school: Lincoln Park HighSchool
+Where you go to school: Lincoln Park High School
 The first piece of technology you owned: Ipad
 Your hometown: idk
 Your field of study or interests: engineering
